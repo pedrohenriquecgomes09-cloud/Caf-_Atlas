@@ -1,0 +1,1072 @@
+/* ========================================
+   CAFÉ ATLAS - ESTILOS BASE
+   ======================================== */
+
+/* Variáveis de Cores */
+:root {
+    --color-dark-brown: #3e2723;
+    --color-light-brown: #5d4037;
+    --color-beige: #d7ccc8;
+    --color-gold: #daa520;
+    --color-white: #ffffff;
+    --color-text: #3e2723;
+    --color-card-prod: #301d15e2;
+}
+
+/* Reset e Estilos Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-white);
+}
+
+/* Header */
+header {
+    background-color: var(--color-dark-brown);
+    color: var(--color-white);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.navbar-brand {
+    height: 80px;
+}
+
+.navbar-brand img {
+    height: 100%;
+    width: auto;
+}
+
+.navbar-nav {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.navbar-nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav a:hover {
+    color: var(--color-gold);
+}
+
+/* Main */
+main {
+    min-height: calc(100vh - 200px);
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Hero Section */
+#hero {
+    height: 100vh;
+    background: linear-gradient(rgba(62, 39, 35, 0.3), rgba(62, 39, 35, 0.3)), url('img/banner_hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: var(--color-white);
+    max-width: 600px;
+    animation: fadeInDown 0.8s ease-in-out;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: var(--color-gold);
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-white);
+    transition: color 0.3s ease;
+}
+
+.hero-content button {
+    background-color: var(--color-gold);
+    color: var(--color-dark-brown);
+    border: none;
+    padding: 0.75rem 2.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero-content button:hover {
+    background-color: var(--color-white);
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Cafés em Destaque Section */
+#cafes-destaque {
+    padding: 4rem 0;
+    background-color: var(--color-beige);
+    border-radius: 8px;
+    margin-bottom: 4rem;
+}
+
+#cafes-destaque h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--color-dark-brown);
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.coffee-card {
+    background-color: var(--color-card-prod);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.coffee-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    border: 2px solid var(--color-gold);
+}
+
+.coffee-card img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.coffee-card h3 {
+    font-size: 1.5rem;
+    margin: 1.5rem;
+    color: var(--color-white);
+}
+
+.coffee-card p {
+    margin: 0 1.5rem;
+    color: #c18b17;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.coffee-card .price {
+    margin: 1rem 1.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-gold);
+}
+
+.coffee-card button {
+    width: calc(100% - 3rem);
+    margin: 1.5rem;
+    background-color: var(--color-gold);
+    color: var(--color-dark-brown);
+    border: none;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.coffee-card button:hover {
+    background-color: var(--color-dark-brown);
+    color: var(--color-gold);
+    transform: scale(1.05);
+}
+
+/* Sobre a Marca Section */
+#sobre-marca {
+    padding: 4rem 0;
+    background-color: var(--color-white);
+    border-radius: 8px;
+    margin-bottom: 4rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+#sobre-marca h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-dark-brown);
+}
+
+.sobre-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.sobre-text p {
+    margin-bottom: 1.5rem;
+    color: var(--color-dark-brown);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.sobre-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Chamada para Ação Section */
+#chamada-acao {
+    padding: 4rem 0;
+    background-color: var(--color-beige);
+    border-radius: 8px;
+    margin-bottom: 4rem;
+}
+
+/* Chamada para Ação Section */
+#chamada-acao {
+    padding: 4rem 0;
+    background-color: var(--color-beige);
+    border-radius: 8px;
+    margin-bottom: 4rem;
+}
+
+.cta-content {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#chamada-acao h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-dark-brown);
+}
+
+#chamada-acao p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+.cta-button {
+    background-color: var(--color-gold);
+    color: var(--color-dark-brown);
+    border: none;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--color-white);
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-dark-brown);
+    color: var(--color-white);
+    text-align: center;
+    padding: 3rem 2rem;
+    border-top: 3px solid var(--color-gold);
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Página Sobre */
+#sobre-page {
+    padding: 4rem 0;
+    background-color: var(--color-white);
+    min-height: 100vh;
+}
+
+#sobre-page .page-title {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--color-dark-brown);
+    margin: 2rem 0 1rem 0;
+    font-weight: bold;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.title-section {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+}
+
+.title-decoration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.title-decoration.bottom {
+    margin-top: 1rem;
+}
+
+.decoration-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+    border-radius: 1px;
+}
+
+.decoration-icon {
+    font-size: 1.5rem;
+    color: var(--color-gold);
+    margin: 0 1rem;
+    animation: pulse 2s infinite;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    color: var(--color-dark-brown);
+    margin: 1rem 0 0 0;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+.about-section {
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+    border-radius: 8px;
+}
+
+.about-section:nth-child(1) {
+    background-color: var(--color-beige);
+}
+
+.about-section:nth-child(2) {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.about-section:nth-child(3) {
+    background-color: #fafafa;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Divisores entre seções */
+.section-divider {
+    height: 4px;
+    background-color: var(--color-dark-brown);
+    margin: 2rem 0;
+    border-radius: 2px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-left .about-text {
+    order: 1;
+}
+
+.about-left .about-image {
+    order: 2;
+}
+
+.about-right .about-image {
+    order: 1;
+}
+
+.about-right .about-text {
+    order: 2;
+}
+
+.about-text h2 {
+    font-size: 2.2rem;
+    color: var(--color-dark-brown);
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+.about-text p {
+    color: var(--color-text);
+    line-height: 1.8;
+    font-size: 1.1rem;
+    text-align: justify;
+    margin-bottom: 1rem;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.02);
+}
+
+/* Cores específicas para strong */
+.color-black {
+    color: var(--color-dark-brown);
+}
+
+.color-gold {
+    color: var(--color-gold);
+}
+
+.color-brown {
+    color: #3f2f29; /* Marrom médio */
+}
+
+/* Página de Produtos */
+#produtos-page {
+    padding: 4rem 0;
+    background-color: var(--color-white);
+    min-height: 100vh;
+    border-radius: 8px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--color-dark-brown);
+    margin-bottom: 3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.product-card {
+    background-color: var(--color-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+    border: 2px solid var(--color-gold);
+}
+
+.product-card img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-size: 1.4rem;
+    margin: 1.5rem;
+    color: var(--color-dark-brown);
+}
+
+.product-description {
+    margin: 0 1.5rem;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.product-weight {
+    margin: 0.75rem 1.5rem;
+    color: var(--color-light-brown);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.product-price {
+    margin: 1rem 1.5rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-gold);
+}
+
+.btn-comprar {
+    width: calc(100% - 3rem);
+    margin: 1.5rem;
+    background-color: var(--color-gold);
+    color: var(--color-dark-brown);
+    border: none;
+    padding: 0.85rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.btn-comprar:hover {
+    background-color: var(--color-dark-brown);
+    color: var(--color-gold);
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Animações */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Media Queries - Tablet */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+        flex-basis: 100%;
+        margin-bottom: 1rem;
+    }
+    
+    .navbar-nav {
+        gap: 1rem;
+        flex-basis: 100%;
+        justify-content: center;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    #cafes-destaque h2 {
+        font-size: 2rem;
+    }
+    
+    .coffee-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .sobre-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    #sobre-marca h2 {
+        font-size: 2rem;
+    }
+    
+    #chamada-acao h2 {
+        font-size: 2rem;
+    }
+    
+    .cta-button {
+        padding: 0.75rem 2rem;
+        font-size: 1rem;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .about-text p {
+        font-size: 1rem;
+    }
+}
+
+/* Media Queries - Mobile */
+@media (max-width: 480px) {
+    body {
+        font-size: 0.9rem;
+    }
+    
+    .navbar-nav {
+        gap: 0.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-content button {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    #cafes-destaque h2 {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .coffee-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .coffee-card h3 {
+        font-size: 1.2rem;
+        margin: 1rem;
+    }
+    
+    .coffee-card p {
+        margin: 0 1rem;
+    }
+    
+    .coffee-card .price {
+        margin: 0.5rem 1rem;
+    }
+    
+    .coffee-card button {
+        width: calc(100% - 2rem);
+        margin: 1rem;
+    }
+    
+    #sobre-marca {
+        padding: 2rem 0;
+    }
+    
+    #sobre-marca h2 {
+        font-size: 1.5rem;
+    }
+    
+    #chamada-acao {
+        padding: 2rem 0;
+    }
+    
+    #chamada-acao h2 {
+        font-size: 1.5rem;
+    }
+    
+    #chamada-acao p {
+        font-size: 0.95rem;
+    }
+    
+    .cta-button {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    footer {
+        padding: 2rem 1rem;
+    }
+    
+    .page-title {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .product-card h3 {
+        font-size: 1.2rem;
+        margin: 1rem;
+    }
+    
+    .product-card img {
+        height: 200px;
+    }
+    
+    .product-price {
+        font-size: 1.5rem;
+        margin: 0.75rem 1rem;
+    }
+    
+    .btn-comprar {
+        width: calc(100% - 2rem);
+        margin: 1rem;
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .about-text h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .about-text p {
+        font-size: 0.95rem;
+        text-align: left;
+    }
+    
+    #sobre-page .page-title {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+}
+
+/* Página de Contato */
+#contato-page {
+    padding: 4rem 0;
+    background-color: var(--color-white);
+    min-height: 100vh;
+}
+
+#contato-page .page-title {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--color-dark-brown);
+    margin-bottom: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.page-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--color-text);
+    margin-bottom: 4rem;
+    font-style: italic;
+}
+
+.contato-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 4rem;
+}
+
+/* Formulário */
+.contato-form {
+    background-color: var(--color-beige);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contato-form h2 {
+    color: var(--color-dark-brown);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--color-dark-brown);
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: var(--color-white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-gold);
+    box-shadow: 0 0 0 3px rgba(218, 165, 32, 0.1);
+    transform: scale(1.02);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--color-gold);
+    color: var(--color-dark-brown);
+    border: none;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.btn-submit:hover {
+    background-color: var(--color-dark-brown);
+    color: var(--color-gold);
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Informações de Contato */
+.contato-info {
+    background-color: var(--color-white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contato-info h2 {
+    color: var(--color-dark-brown);
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.info-item:hover {
+    background-color: var(--color-beige);
+    transform: translateX(5px);
+}
+
+.info-icon {
+    font-size: 2rem;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.info-content h3 {
+    color: var(--color-dark-brown);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.info-content p {
+    color: var(--color-text);
+    margin: 0.25rem 0;
+    line-height: 1.4;
+}
+
+/* Redes Sociais */
+.social-media {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 2px solid var(--color-beige);
+}
+
+.social-media h3 {
+    color: var(--color-dark-brown);
+    margin-bottom: 1rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-link {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: var(--color-gold);
+    color: var(--color-dark-brown);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    background-color: var(--color-dark-brown);
+    color: var(--color-gold);
+    transform: scale(1.05);
+}
+
+/* Mapa */
+.map-section {
+    background-color: var(--color-beige);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.map-section h2 {
+    color: var(--color-dark-brown);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.map-container {
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Animações */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.contato-form {
+    animation: slideInLeft 0.8s ease-in-out;
+}
+
+.contato-info {
+    animation: slideInRight 0.8s ease-in-out;
+}
+
+/* Responsividade Contato */
+@media (max-width: 768px) {
+    .contato-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contato-form,
+    .contato-info {
+        animation: none;
+    }
+
+    .info-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-icon {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-link {
+        text-align: center;
+    }
+}
